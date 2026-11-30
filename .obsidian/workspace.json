@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10-Resources/LinkedIn/NTTDATA/NTTDATA Interview Preparation.md",
+                "file": "10-Resources/LinkedIn/Deloitte/Deloitte Deloitte phase 3 Interview Preparation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "NTTDATA Interview Preparation"
+              "title": "Deloitte Deloitte phase 3 Interview Preparation"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 438.16668701171875
   },
   "right": {
     "id": "45352f0ee414b5ca",
@@ -190,8 +190,13 @@
   },
   "active": "d0ef82acb6c2b9f9",
   "lastOpenFiles": [
-    "git",
+    "10-Resources/LinkedIn/Deloitte/Deloitte Deloitte phase 2 Interview Preparation.md",
+    "10-Resources/LinkedIn/Deloitte/Deloitte Deloitte phase 3 Interview Preparation.md",
+    "01-DSA/02-Java-Core/13-Arrays-Arraylist.md",
+    "01-DSA/02-Java-Core/03-Java-Program-Structure.md",
     "10-Resources/LinkedIn/NTTDATA/NTTDATA Interview Preparation.md",
+    "10-Resources/LinkedIn/Deloitte/Deloitte Interview Preparation.md",
+    "git",
     "10-Resources/LinkedIn/VKTechno Solutions Pvt Ltd/VKTechno Solutions Pvt Ltd Interview Preparation.md",
     "10-Resources/LinkedIn/NTTDATA",
     "10-Resources/LinkedIn/Untitled.md",
