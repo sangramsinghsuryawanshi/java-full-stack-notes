@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10-Resources/LinkedIn/Scenario-Based Questions/Scenario-Based Phase 3 Interview Preparation.md",
+                "file": "02-Java/02-Multithreading.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Scenario-Based Phase 3 Interview Preparation"
+              "title": "02-Multithreading"
             }
           }
         ]
@@ -190,15 +190,18 @@
   },
   "active": "d0ef82acb6c2b9f9",
   "lastOpenFiles": [
-    "10-Resources/LinkedIn/Scenario-Based Questions/Scenario-Based Phase 2 Interview Preparation.md",
-    "10-Resources/LinkedIn/Scenario-Based Questions/Scenario-Based Phase 3 Interview Preparation.md",
-    "10-Resources/LinkedIn/LTM/LTM Phase 1 Interview Preparation.md",
+    "10-Resources/LinkedIn/EY/EY Phase 2 Interview Preparation.md",
+    "02-Java/02-Multithreading.md",
+    "10-Resources/LinkedIn/EY/EY Phase 1 Interview Preparation.md",
     "10-Resources/LinkedIn/Scenario-Based Questions/Scenario-Based Phase 1 Interview Preparation.md",
+    "10-Resources/LinkedIn/Scenario-Based Questions/Scenario-Based Phase 4 Interview Preparation.md",
+    "10-Resources/LinkedIn/Scenario-Based Questions/Scenario-Based Phase 3 Interview Preparation.md",
+    "10-Resources/LinkedIn/Scenario-Based Questions/Scenario-Based Phase 2 Interview Preparation.md",
+    "10-Resources/LinkedIn/LTM/LTM Phase 1 Interview Preparation.md",
     "10-Resources/LinkedIn/NTTDATA/NTTDATA Phase 1 Interview Preparation.md",
     "10-Resources/LinkedIn/Infosys/Infosys Phase 2 Interview Preparation.md",
     "10-Resources/LinkedIn/LTM",
     "10-Resources/LinkedIn/Infosys/Infosys Phase 1 Interview Preparation.md",
-    "10-Resources/LinkedIn/EY/EY Phase 1 Interview Preparation.md",
     "10-Resources/LinkedIn/Java Backend Developer Interview Notes/Phase 3.md",
     "10-Resources/LinkedIn/EY",
     "10-Resources/LinkedIn/Deloitte/Deloitte Phase 2 Interview Preparation.md",
@@ -219,8 +222,6 @@
     "10-Resources/LinkedIn/Java Backend Developer Interview Notes",
     "10-Resources/LinkedIn/Java Backend Developer Interview Notes.md",
     "01-DSA/02-Java-Core/13-Arrays-Arraylist.md",
-    "01-DSA/02-Java-Core/03-Java-Program-Structure.md",
-    "10-Resources/LinkedIn/Deloitte/Deloitte Interview Preparation.md",
     "git",
     "10-Resources/LinkedIn/NTTDATA",
     "10-Resources/LinkedIn/VKTechno Solutions Pvt Ltd"
