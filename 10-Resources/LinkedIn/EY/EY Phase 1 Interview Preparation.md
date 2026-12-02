@@ -3882,3 +3882,4 @@ double amount = 100.50;
 ```
 
 because floating-point arithmetic can introduce precision errors.
+
