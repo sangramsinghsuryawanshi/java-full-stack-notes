@@ -18,8 +18,8 @@ Docker is an open-source platform that simplifies the deployment, scaling, and m
 
 This is one of the most commonly asked Docker basics questions, so it's worth covering explicitly:
 
-- A [****Docker image****](https://www.geeksforgeeks.org/devops/what-is-docker-image/) is a read-only, layered template that contains the application code, runtime, libraries, and configuration needed to run an application. Images are built once (usually from a Dockerfile) and can be reused to create any number of containers.
-- A ****Docker container**** is a running (or stopped) instance of an image. When you run an image, Docker adds a thin writable layer on top of the image's read-only layers — that writable layer is where any runtime changes (new files, logs, temp data) are stored.
+- A [***Docker image***](https://www.geeksforgeeks.org/devops/what-is-docker-image/) is a read-only, layered template that contains the application code, runtime, libraries, and configuration needed to run an application. Images are built once (usually from a Dockerfile) and can be reused to create any number of containers.
+- A ***Docker container*** is a running (or stopped) instance of an image. When you run an image, Docker adds a thin writable layer on top of the image's read-only layers — that writable layer is where any runtime changes (new files, logs, temp data) are stored.
 
 ### 4. What are the Features of Docker?
 

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01-DSA/02-Java-Core/15-Linear Search.md",
+                "file": "08-Interview-Prep/Docker Interview Questions and Answers.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "15-Linear Search"
+              "title": "Docker Interview Questions and Answers"
             }
           }
         ]
@@ -190,6 +190,8 @@
   },
   "active": "d0ef82acb6c2b9f9",
   "lastOpenFiles": [
+    "02-Java/01-Variable.md",
+    "01-DSA/02-Java-Core/15-Linear Search.md",
     "01-DSA/02-Java-Core/16-Binary Search.md",
     "10-Resources/LinkedIn/Scenario-Based Questions/Scenario-Based Phase 4 Interview Preparation.md",
     "10-Resources/LinkedIn/Java Backend Developer Interview Notes/Phase 3.md",
@@ -215,8 +217,6 @@
     "10-Resources/LinkedIn/Accenture/Accenture Phase 1 Interview Preparation.md",
     "10-Resources/LinkedIn/Scenario-Based Questions/Important Scenario-Based Interview Questions.md",
     "10-Resources/LinkedIn/NTTDATA/NTTDATA Interview Preparation.md",
-    "10-Resources/LinkedIn/Deloitte/Deloitte Deloitte phase 2 Interview Preparation.md",
-    "10-Resources/LinkedIn/Deloitte/Deloitte Deloitte phase 1 Interview Preparation.md",
     "10-Resources/LinkedIn/LTM",
     "10-Resources/LinkedIn/EY",
     "10-Resources/LinkedIn/IRIS Software Group",
