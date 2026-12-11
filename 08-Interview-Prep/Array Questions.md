@@ -289,8 +289,7 @@ Yes.
 Example:
 
 ```
-void display(int[] arr) 
-{
+void display(int[] arr) {
     // process array
 }
 ```
