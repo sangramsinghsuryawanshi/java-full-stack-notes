@@ -15,7 +15,10 @@
               "state": {
                 "file": "08-Interview-Prep/Java Backend Developer – 1,000 Question Interview Preparation Program/01 · Core Java Fundamentals.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "01 · Core Java Fundamentals"

@@ -45,6 +45,7 @@ Because, Java is called platform-independent because Java code is compiled into 
     
 
 **Follow-up:** Can we execute a Java program without installing a JDK?
+Yes, we can run a Java application without installing the JDK if we have a compatible Java Runtime Environment (JRE) installed. The JDK is required when we need to compile Java source code using `javac`.
 
 ### **Q3. Why is Java platform-independent but not fully platform-independent at runtime?**
 
@@ -227,3 +228,317 @@ Garbage collection is an automatic memory-management process in Java that identi
 **Follow-up:** Can an object become eligible for garbage collection while its reference variable still exists?
 
 Yes. If the reference variable no longer points to that object, for example, after reassignment, the object may become unreachable.
+
+### **Q11. What are variables in Java? Explain their types.**
+
+**Answer:**
+
+A variable is a named memory location used to store data.
+
+Java has three main types of variables:
+
+1. Local variable – Declared inside a method, constructor or block.
+    
+2. Instance variable – Declared inside a class but outside methods, without the `static` keyword.
+    
+3. Static variable – Declared using the `static` keyword and shared at the class level.
+    
+
+**Example:**
+
+```
+public class Employee {
+
+    int employeeId = 101;          // Instance variable
+    static String company = "ABC"; // Static variable
+
+    public void display() {
+        int age = 24;              // Local variable
+        System.out.println(age);
+    }
+}
+```
+
+**Follow-up questions:**
+
+- What is the default value of an instance variable?
+    
+- Do local variables have default values?
+    
+- Can we access static variables without creating an object?
+    
+
+### **Q12. What is the difference between static and non-static variables?**
+
+**Answer:**
+
+|Static variable|Non-static variable|
+|---|---|
+|Belongs to the class|Belongs to an object|
+|Declared using static|No static keyword|
+|One shared class-level variable|Each object has its own copy|
+|Access using class name|Access using object reference|
+
+**Example:**
+
+```
+class Employee {
+    static String company = "ABC";
+    String name;
+
+    Employee(String name) {
+        this.name = name;
+    }
+}
+```
+
+### **Q13. What is a method in Java?**
+
+**Answer:**
+
+A method is a block of code that performs a specific task. It helps us achieve code reusability, modularity and maintainability.
+
+**Example:**
+
+```
+public class Calculator {
+
+    public int add(int a, int b) {
+        return a + b;
+    }
+
+    public static void main(String[] args) {
+        Calculator obj = new Calculator();
+        System.out.println(obj.add(10, 20));
+    }
+}
+```
+
+Output: `30`
+
+**Follow-up:**
+
+- What is the difference between a method declaration and method definition?
+    
+- Can a method return multiple values?
+    
+- Can we declare a method without a return value?
+    
+
+### **Q14. What is method overloading in Java?**
+
+**Answer:**
+
+Method overloading means defining multiple methods with the same name but different parameter lists within the same class.
+
+It is an example of compile-time polymorphism.
+
+**Example:**
+
+```
+class Calculator {
+
+    int add(int a, int b) {
+        return a + b;
+    }
+
+    int add(int a, int b, int c) {
+        return a + b + c;
+    }
+
+    double add(double a, double b) {
+        return a + b;
+    }
+}
+```
+
+**Important:** Changing only the return type is not sufficient for method overloading.
+
+### **Q15. What is a constructor in Java?**
+
+**Answer:**
+
+A constructor is a special class member used to initialize an object.
+
+Important characteristics:
+
+- Constructor name must match the class name.
+    
+- It does not have a return type.
+    
+- It is invoked during object creation.
+    
+- Constructors can be overloaded.
+    
+- Constructors cannot be overridden.
+    
+
+**Example:**
+
+```
+class Employee {
+
+    int id;
+    String name;
+
+    Employee(int id, String name) {
+        this.id = id;
+        this.name = name;
+    }
+}
+```
+
+### **Q16. What is the difference between a constructor and a method?**
+
+|Constructor|Method|
+|---|---|
+|Initializes an object|Performs an operation|
+|Same name as class|Can have any valid method name|
+|No return type|Has a return type or void|
+|Invoked during object creation|Called explicitly or through other code|
+|Cannot be overridden|Can be overridden|
+
+### **Q17. What are the types of constructors in Java?**
+
+**Answer:**
+
+Commonly discussed constructor types are:
+
+1. Default constructor – Automatically provided by the compiler if no constructor is declared.
+    
+2. No-argument constructor – Explicitly declared constructor without parameters.
+    
+3. Parameterized constructor – Accepts parameters to initialize object properties.
+    
+
+**Example:**
+
+```
+class Student {
+
+    int id;
+
+    // No-argument constructor
+    Student() {
+        id = 0;
+    }
+
+    // Parameterized constructor
+    Student(int id) {
+        this.id = id;
+    }
+}
+```
+
+**Important interview point:** A compiler-provided default constructor is different from a programmer-written no-argument constructor.
+
+### **Q18. What is the this keyword in Java?**
+
+**Answer:**
+
+`this` is a reference to the current object.
+
+Common uses:
+
+1. Refer to current class instance variables.
+    
+2. Call current class methods.
+    
+3. Invoke another constructor using `this()`.
+    
+4. Pass the current object as an argument.
+    
+5. Return the current object from a method.
+    
+
+**Example:**
+
+```
+class Employee {
+
+    int id;
+
+    Employee(int id) {
+        this.id = id;
+    }
+}
+```
+
+Here, `this.id` refers to the instance variable, while `id` refers to the constructor parameter.
+
+### **Q19. What is the static keyword in Java?**
+
+**Answer:**
+
+The `static` keyword makes a member belong to the class rather than individual instances.
+
+It can be used with:
+
+- Variables
+    
+- Methods
+    
+- Initialization blocks
+    
+- Nested classes
+    
+
+**Example:**
+
+```
+class Employee {
+
+    static String company = "ABC";
+
+    static void displayCompany() {
+        System.out.println(company);
+    }
+
+    public static void main(String[] args) {
+        Employee.displayCompany();
+    }
+}
+```
+
+**Important follow-ups:**
+
+- Can a static method access non-static variables directly? No.
+    
+- Can we use `this` inside a static method? No.
+    
+- Can a static method be overridden? Not in the polymorphic sense; static methods are hidden.
+    
+
+### **Q20. What is the difference between final, finally and finalize()?**
+
+**Answer:**
+
+These three terms have different purposes.
+
+|Term|Purpose|
+|---|---|
+|final|Restricts reassignment, overriding or inheritance depending on usage|
+|finally|Exception-handling block that normally executes after try/catch|
+|finalize()|Legacy garbage-collection-related method, deprecated and unreliable|
+
+**Example:**
+
+```
+public class Test {
+
+    public static void main(String[] args) {
+
+        final int age = 24;
+
+        try {
+            System.out.println(age);
+        } catch (Exception e) {
+            System.out.println(e);
+        } finally {
+            System.out.println("Finally executed");
+        }
+    }
+}
+```
+
+**Important:** Avoid using `finalize()` in modern Java. It is deprecated for removal.
