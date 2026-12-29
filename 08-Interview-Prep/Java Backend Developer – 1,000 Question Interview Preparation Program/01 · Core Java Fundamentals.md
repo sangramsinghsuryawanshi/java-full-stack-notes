@@ -262,11 +262,22 @@ public class Employee {
 **Follow-up questions:**
 
 - What is the default value of an instance variable?
-    
+  In Java, instance variables get default values automatically when an object is created.
+
+| Data type                                   | Default value |
+| ------------------------------------------- | ------------- |
+| `int`                                       | `0`           |
+| `long`                                      | `0L`          |
+| `float`                                     | `0.0f`        |
+| `double`                                    | `0.0d`        |
+| `char`                                      | `'\u0000'`    |
+| `boolean`                                   | `false`       |
+| Reference types (`String`, Objects, Arrays) | `null`        |
+
 - Do local variables have default values?
-    
+    No. Local variables do not get default values automatically. They must be initialized before accessing them.
 - Can we access static variables without creating an object?
-    
+    Yes. Static variables belong to the class rather than individual objects. We can access them using the class name.
 
 ### **Q12. What is the difference between static and non-static variables?**
 
@@ -319,11 +330,14 @@ Output: `30`
 **Follow-up:**
 
 - What is the difference between a method declaration and method definition?
-    
+    Method declaration: Specifies the method's name, return type, and parameters. It tells the compiler about the method. Method definition: Contains the actual implementation or body of the method.
 - Can a method return multiple values?
-    
+    No, a Java method can directly return only one value. However, we can return multiple values together using:
+    1. An array.
+    2. A class or object.
+    3. A collection such as List or Map.
 - Can we declare a method without a return value?
-    
+    Yes. In Java, we use the `void` keyword when a method does not return any value.
 
 ### **Q14. What is method overloading in Java?**
 
@@ -542,3 +556,404 @@ public class Test {
 ```
 
 **Important:** Avoid using `finalize()` in modern Java. It is deprecated for removal.
+
+### **Q21. What is a String in Java?**
+
+**Answer:**
+
+A String is an object in Java that represents a sequence of characters.
+
+Java provides the `String` class in the `java.lang` package.
+
+Example:
+
+```
+String name = "Java";
+```
+
+Important points:
+
+- String is a class, not a primitive data type.
+    
+- Strings are immutable.
+    
+- String objects can be created using literals or the `new` keyword.
+    
+- String literals can be stored in the String Constant Pool.
+    
+
+**Follow-up questions:**
+
+1. Why is String a class in Java?
+    
+2. Is String a primitive or non-primitive data type?
+    
+3. Can we modify a String after creating it?
+    
+
+### **Q22. Why is String immutable in Java?**
+
+**Answer:**
+
+String is immutable because once a String object is created, its value cannot be changed.
+
+If we perform an operation that appears to modify a String, Java creates a new String object instead of modifying the original object.
+
+**Example:**
+
+```
+public class StringExample {
+    public static void main(String[] args) {
+
+        String s = "Java";
+
+        s.concat(" Developer");
+
+        System.out.println(s);
+    }
+}
+```
+
+**Output:**
+
+```
+Java
+```
+
+Why?
+
+Because `concat()` returns a new String, but we haven't assigned the returned value to `s`.
+
+Correct approach:
+
+```
+s = s.concat(" Developer");
+System.out.println(s);
+```
+
+Output:
+
+```
+Java Developer
+```
+
+**Reasons for String immutability:**
+
+1. Security.
+    
+2. Thread safety.
+    
+3. String pool optimization.
+    
+4. Reliable hashCode caching.
+    
+5. Safe use as HashMap keys.
+    
+
+**Follow-up:** Can we make a mutable String?
+
+We can use `StringBuilder` or `StringBuffer`.
+
+### **Q23. What is the String Constant Pool in Java?**
+
+**Answer:**
+
+String Constant Pool (SCP) is a special area within the JVM heap used to store and reuse String literals.
+
+When we create a String literal, JVM checks whether an equal literal already exists in the pool.
+
+If it exists, the existing pooled String reference is reused. Otherwise, a pooled String is created.
+
+**Example:**
+
+```
+public class Test {
+    public static void main(String[] args) {
+
+        String s1 = "Java";
+        String s2 = "Java";
+
+        System.out.println(s1 == s2);
+    }
+}
+```
+
+**Output:**
+
+```
+true
+```
+
+**Explanation:**
+
+Both variables refer to the same pooled String object.
+
+**Follow-up:** Where is the String Constant Pool stored?
+
+In modern Java, pooled Strings are stored in the JVM heap.
+
+### **Q24. What is the difference between String literal and String object created using new?**
+
+**Answer:**
+
+|String literal|Using new keyword|
+|---|---|
+|`String s = "Java";`|`String s = new String("Java");`|
+|Reuses an existing pooled String when available|Explicitly creates a distinct String object|
+|Can avoid creating another object|Creates a new String object|
+|Uses the pool|The resulting object is not the pooled object|
+
+**Example:**
+
+```
+public class Test {
+    public static void main(String[] args) {
+
+        String s1 = "Java";
+        String s2 = new String("Java");
+
+        System.out.println(s1 == s2);
+        System.out.println(s1.equals(s2));
+    }
+}
+```
+
+**Output:**
+
+```
+false
+true
+```
+
+**Explanation:**
+
+- `==` compares references.
+    
+- `equals()` compares String content.
+    
+
+### **Q25. What is the difference between String, StringBuilder and StringBuffer?**
+
+**Answer:**
+
+All three are used to work with character sequences, but they differ in mutability and synchronization.
+
+|Feature|String|StringBuilder|StringBuffer|
+|---|---|---|---|
+|Mutable|No|Yes|Yes|
+|Thread-safe|Immutable|No|Yes, synchronized methods|
+|Performance for repeated modifications|Less suitable|Generally faster|Generally slower than StringBuilder|
+|Introduced|Java 1.0|Java 5|Java 1.0|
+
+**Example:**
+
+```
+public class Test {
+    public static void main(String[] args) {
+
+        StringBuilder sb = new StringBuilder("Java");
+
+        sb.append(" Developer");
+
+        System.out.println(sb);
+    }
+}
+```
+
+Output:
+
+```
+Java Developer
+```
+
+**Interview tip:** Use StringBuilder for repeated modifications in a single-threaded context. StringBuffer provides synchronized methods for shared mutable character sequences, although synchronization does not automatically make every compound operation safe.
+
+### **Q26. What is the difference between append() and concat()?**
+
+**Answer:**
+
+Both operations combine character sequences, but they work differently.
+
+|append()|concat()|
+|---|---|
+|Available in StringBuilder and StringBuffer|Available in String|
+|Modifies the existing mutable object|Returns a new String|
+|Supports multiple data types through overloads|Accepts a String|
+|Suitable for repeated modifications|Suitable for String concatenation|
+
+**Example:**
+
+```
+String s = "Hello";
+s.concat(" Java");
+
+System.out.println(s);
+```
+
+Output:
+
+```
+Hello
+```
+
+Whereas:
+
+```
+StringBuilder sb = new StringBuilder("Hello");
+sb.append(" Java");
+
+System.out.println(sb);
+```
+
+Output:
+
+```
+Hello Java
+```
+
+### **Q27. What is the difference between equals() and equalsIgnoreCase()?**
+
+**Answer:**
+
+- `equals()` compares String contents, considering uppercase and lowercase differences.
+    
+- `equalsIgnoreCase()` compares String contents without considering case differences.
+    
+
+**Example:**
+
+```
+String s1 = "JAVA";
+String s2 = "java";
+
+System.out.println(s1.equals(s2));
+System.out.println(s1.equalsIgnoreCase(s2));
+```
+
+Output:
+
+```
+false
+true
+```
+
+### **Q28. What is the difference between StringBuilder and StringBuffer in terms of thread safety?**
+
+**Answer:**
+
+StringBuilder is not synchronized, so it is not designed for safe concurrent modification by multiple threads.
+
+StringBuffer has synchronized methods, which provide thread-safe individual operations.
+
+**Example:**
+
+```
+StringBuffer sb = new StringBuffer("Java");
+
+sb.append(" Backend");
+System.out.println(sb);
+```
+
+Output:
+
+```
+Java Backend
+```
+
+**Real-world example:**
+
+If multiple threads share and modify the same character buffer, StringBuffer can be useful. If the buffer is local to a method and not shared, StringBuilder is generally preferred.
+
+### **Q29. What is the difference between substring(), split() and replace()?**
+
+**Answer:**
+
+These are commonly used String methods.
+
+**1. substring()**
+
+Extracts a portion of a String.
+
+```
+String s = "JavaDeveloper";
+
+System.out.println(s.substring(0, 4));
+```
+
+Output: `Java`
+
+The starting index is inclusive and ending index is exclusive.
+
+**2. split()**
+
+Splits a String into an array using a regular expression.
+
+```
+String s = "Java,Spring,SQL";
+
+String[] arr = s.split(",");
+
+for (String value : arr) {
+    System.out.println(value);
+}
+```
+
+Output:
+
+```
+Java
+Spring
+SQL
+```
+
+**3. replace()**
+
+Replaces matching characters or character sequences.
+
+```
+String s = "Java Developer";
+
+System.out.println(s.replace("Java", "Spring"));
+```
+
+Output: `Spring Developer`
+
+### **Q30. What is the difference between intern() and a normal String object?**
+
+**Answer:**
+
+The `intern()` method returns the canonical pooled String corresponding to the String's content.
+
+If an equal String is already in the pool, it returns the pooled reference. Otherwise, it adds the String to the pool and returns the canonical reference.
+
+**Example:**
+
+```
+public class Test {
+    public static void main(String[] args) {
+
+        String s1 = new String("Java");
+        String s2 = s1.intern();
+
+        String s3 = "Java";
+
+        System.out.println(s1 == s2);
+        System.out.println(s2 == s3);
+    }
+}
+```
+
+**Output:**
+
+```
+false
+true
+```
+
+**Explanation:**
+
+- `s1` refers to the explicitly created String object.
+    
+- `s2` refers to the pooled canonical String.
+    
+- `s3` refers to the same pooled String.
