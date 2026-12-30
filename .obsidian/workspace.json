@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "08-Interview-Prep/Java Backend Developer – 1,000 Question Interview Preparation Program/01 · Core Java Fundamentals.md",
+                "file": "02-Java/03-Exception Handling.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "01 · Core Java Fundamentals"
+              "title": "03-Exception Handling"
             }
           }
         ]
@@ -193,8 +193,9 @@
   },
   "active": "d0ef82acb6c2b9f9",
   "lastOpenFiles": [
-    "08-Interview-Prep/Array Questions.md",
     "08-Interview-Prep/Java Backend Developer – 1,000 Question Interview Preparation Program/01 · Core Java Fundamentals.md",
+    "02-Java/03-Exception Handling.md",
+    "08-Interview-Prep/Array Questions.md",
     "10-Resources/LinkedIn/Infosys/Infosys Phase 1 Interview Preparation.md",
     "08-Interview-Prep/Java Backend Developer – 1,000 Question Interview Preparation Program",
     "01-DSA/02-Java-Core/10-Data-Types.md",
@@ -220,7 +221,6 @@
     "10-Resources/LinkedIn/EY/EY Phase 2 Interview Preparation.md",
     "10-Resources/LinkedIn/EY/EY Phase 1 Interview Preparation.md",
     "10-Resources/LinkedIn/Deloitte/Deloitte Phase 3 Interview Preparation.md",
-    "10-Resources/LinkedIn/Deloitte/Deloitte Phase 2 Interview Preparation.md",
     "10-Resources/LinkedIn/LTM",
     "10-Resources/LinkedIn/EY",
     "10-Resources/LinkedIn/IRIS Software Group",
