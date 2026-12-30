@@ -9,7 +9,7 @@ An array is a collection of elements of the **same data type** stored in **conti
 Example:
 
 ```
-int[] arr = {10, 20, 30, 40, 50};
+int[] arr = {10, 20, 30, 40};
 ```
 
 ---
